@@ -1,5 +1,5 @@
 ### Hi there 👋
-- 🔭 I'm a rookie infra RD, currently focused on vector search in database systems.                          
+- 🔭 I'm a rookie infra RD, currently focused on database and search systems.                          
 - 🌱 Developing abilities for better code abstraction and quality.
 - 👯 Looking to collaborate on making changes to the world
 - 📫 How to reach me: tangsiyang2001@gmail.com
